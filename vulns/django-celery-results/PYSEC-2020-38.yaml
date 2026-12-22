@@ -12,7 +12,7 @@ affected:
   - type: ECOSYSTEM
     events:
     - introduced: '0'
-    - fixed: 2.0.0
+    - fixed: 2.4.0
   versions:
   - 1.0.0
   - 1.0.1
@@ -24,6 +24,12 @@ affected:
   - 1.1.2
   - 1.2.0
   - 1.2.1
+  - 2.0.0
+  - 2.0.1
+  - 2.1.0
+  - 2.2.0
+  - 2.3.0
+  - 2.3.1
 references:
 - type: REPORT
   url: https://github.com/celery/django-celery-results/issues/142
