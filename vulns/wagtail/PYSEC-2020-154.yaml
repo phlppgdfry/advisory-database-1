@@ -32,13 +32,17 @@ affected:
     events:
     - introduced: "2.7"
     - fixed: 2.7.4
-    - introduced: "2.9"
+    - introduced: "2.8"
     - fixed: 2.9.3
   versions:
   - "2.7"
   - 2.7.1
   - 2.7.2
   - 2.7.3
+  - "2.8"
+  - 2.8.1
+  - 2.8.2
+  - 2.9rc1
   - "2.9"
   - 2.9.1
   - 2.9.2
